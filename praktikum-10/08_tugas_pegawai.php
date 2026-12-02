@@ -128,29 +128,11 @@ final class LaporanPegawai
 
 
 $daftarPegawai = [
-    new PegawaiTetap(
-        "P001",
-        "Andi",
-        5000000,
-        1000000
-    ),
-
-    new PegawaiKontrak(
-        "P002",
-        "Siti",
-        4000000
-    ),
-
-    new PegawaiTetap(
-        "P003",
-        "Budi",
-        5000000,
-        1000000
-    ),
+    new PegawaiTetap("P001", "Andi", 5000000, 1000000),
+    new PegawaiKontrak("P002", "Siti", 4000000),
+    new PegawaiTetap("P003", "Budi", 5000000, 1000000),
 
 ];
-
-
 
 $laporan = new LaporanPegawai();
 $laporan->tampilkan($daftarPegawai);
